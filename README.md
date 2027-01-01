@@ -45,9 +45,11 @@ I build interactive dashboards and study how cyber attacks work and how to defen
 - KC7 Foundation - Security Analyst II Completed
 - KC7 Foundation - Security Analyst III In Progress
 - Solved 15 Virtual Cybersecurity Cases - [View All Certificates](https://github.com/asimjaan119/kc7-cybersecurity-cases)
+- 30-Days SQL Micro Course Completed - Satish Dhawale (Skill Course) - [View Certificate & Assignment](https://github.com/asimjaan119/sql-certification-portfolio)
 
 ## My Projects
 - [Board Result Performance Dashboard](https://github.com/asimjaan119/board-result-performance-dashboard) - City-wise Board result analysis dashboard in Excel
+-  Hospital Data Analysis using SQL Server - 10 queries on 100 hospital records covering aggregation, grouping, and date functions - [View Project](https://github.com/asimjaan119/sql-certification-portfolio)
 
 ## Currently Learning
 - Advanced Cybersecurity
