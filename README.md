@@ -39,6 +39,13 @@ I build interactive dashboards and study how cyber attacks work and how to defen
 - SQL
 - MongoDB
 
+## Certifications & Achievements
+
+- KC7 Foundation - Security Analyst I Completed
+- KC7 Foundation - Security Analyst II Completed
+- KC7 Foundation - Security Analyst III In Progress
+- Solved 15 Virtual Cybersecurity Cases - [View All Certificates](https://github.com/asimjaan119/kc7-cybersecurity-cases)
+
 ## My Projects
 - [Board Result Performance Dashboard](https://github.com/asimjaan119/board-result-performance-dashboard) - City-wise Board result analysis dashboard in Excel
 
