@@ -57,4 +57,4 @@ I build interactive dashboards and study how cyber attacks work and how to defen
 - Advanced Power BI & Data Analysis
 
 ## Connect With Me
-- GitHub: https://github.com/asimjaan119
+- LinkedIn: [Muhammad Asim](https://www.linkedin.com/in/muhammadasim1199)
