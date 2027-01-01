@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Muhammad Asim 👋
 
-<!--
-**asimjaan119/asimjaan119** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+I am learning Cybersecurity and Data Analysis.
+I build interactive dashboards and study how cyber attacks work and how to defend against them.
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Cybersecurity
+- Network, Wireless & Web Attacks
+- DoS / DDoS, Man-in-the-Middle, SQL Injection, XSS
+- KQL for Microsoft Sentinel & Defender
+- Threat Hunting & Log Analysis
+- Security Concepts & Attack Analysis
+
+### Data Analysis
+- Microsoft Excel & MS Office
+- Pivot Tables, Pivot Charts & Slicers
+- Power BI Dashboards
+- Data Cleaning & Analysis
+
+### Programming & Databases
+- Python
+- C++ & OOPs
+- SQL
+- MongoDB
+
+## My Projects
+- [Board Result Performance Dashboard](https://github.com/asimjaan119/board-result-performance-dashboard) - City-wise Board result analysis dashboard in Excel
+
+## Currently Learning
+- Advanced Cybersecurity
+- Advanced Power BI & Data Analysis
+
+## Connect With Me
+- GitHub: https://github.com/asimjaan119
